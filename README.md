@@ -23,13 +23,17 @@ core application. It does not depend on Motherboard's official `warranty` module
 
 ## Requirements
 
-- Motherboard `26.9.18.1` or newer.
+- Motherboard `26.100` or newer.
 - PHP `8.4` or newer.
 - A Motherboard installation using its supported MySQL or MariaDB database.
 
 The module declares these minimum versions in
 `eds-warranty-cards/index.php`. Known future incompatibilities may add an upper
 version limit in a later release.
+
+Starting with module version `0.12.2`, the Motherboard requirement uses the
+current two-segment version scheme. Installations on an older four-segment
+Motherboard release must upgrade Motherboard before updating this module.
 
 ## Installation
 

@@ -3,6 +3,9 @@
 Optional module, disabled by default. All code, translations and schema belong to
 this directory. No dependency on the author's Warranty module.
 
+Module version 0.12.2 requires Motherboard 26.100 or newer and PHP 8.4 or newer.
+Its Motherboard minimum uses the current two-segment version scheme.
+
 ## Draft content limits
 
 Version 0.12.0 applies the same server-side limits when a draft is saved and

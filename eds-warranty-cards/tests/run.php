@@ -34,7 +34,7 @@ function rejects(callable $operation, string $message): void {
 
 $definition = require dirname(__DIR__) . '/index.php';
 check($definition['default_enabled'] === false, 'disabled by default, side-effect-free discovery');
-check($definition['version'] === '0.12.1', 'Git-visible local Quill relocation uses a module patch version');
+check($definition['version'] === '0.12.2', 'module release version');
 check(!isset($definition['dependencies']), 'no required Inventory or Warranty module dependency');
 $bg = require dirname(__DIR__) . '/lang/bg-bg.php';
 $en = require dirname(__DIR__) . '/lang/en-us.php';
